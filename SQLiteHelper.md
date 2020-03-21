@@ -2,14 +2,18 @@
 
 ```Python
 from SQLiteHelper import Player
+```
 
-# 添加绑定
+### 添加绑定
+```Python
 try:
-    Player(QQ号:str:XboxID:str)
+    Player(QQ号,XboxID)
 except Player.TooManyPlayersException:
     ## 当已存在相同的QQ号时会导致此异常
-
-# 获取信息
+    print('此QQ号已被绑定')
+```
+### 获取信息
+```Python
 try:
     ## 方法1
     player = Player(QQ号)
@@ -23,12 +27,22 @@ try:
     player.GamerName() ### 获得Xbox ID
 except Palyer.PlayerNotFoundException:
     ## 无法根据提供的数据找到玩家信息时会导致此异常
+    print('找不到此玩家')
 
-# 其它
+```
+
+### 其它
+```Python
 player = Player(QQ号)
 str(player) ## 可获得 Xbox ID
 int(player) ## 可获得 QQ号
-
-Player.list() ## 获得所有玩家(返回 list )
+```
+#### 获得玩家列表:
+```Python
+Player.list()
 ## 此方法为静态方法
+```
+返回值:
+```Python
+[{'qq':'xxx','id':'xxx'},{'qq':'xxx','id':'xxx'},...]
 ```
