@@ -12,20 +12,23 @@ except Player.TooManyPlayersException:
 # 获取信息
 try:
     ## 方法1
-    Player(QQ号)
+    player = Player(QQ号)
     ## 方法2
-    Player(QQNumber=QQ号)
+    player = Player(QQNumber=QQ号)
     ## 方法3
-    Player(GamerName=Xbox ID)
+    player = Player(GamerName=Xbox ID)
     
-    ## new Player 之后可以获得对应的QQ号和Xbox ID
-    ## 以方法一举例
-    Player(QQ号).QQNumber() ### 获得QQ号
-    Player(QQ号).GamerName() ### 获得Xbox ID
+    ## 构建 Player 之后可以获得对应的QQ号和Xbox ID
+    player.QQNumber() ### 获得QQ号
+    player.GamerName() ### 获得Xbox ID
 except Palyer.PlayerNotFoundException:
     ## 无法根据提供的数据找到玩家信息时会导致此异常
 
 # 其它
-str(Player) ##可获得 Xbox ID
-int(Player) ##可获得 QQ号
+player = Player(QQ号)
+str(player) ## 可获得 Xbox ID
+int(player) ## 可获得 QQ号
+
+Player.list() ## 获得所有玩家(返回 list )
+## 此方法为静态方法
 ```
