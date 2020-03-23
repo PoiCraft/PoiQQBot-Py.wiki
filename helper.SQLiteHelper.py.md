@@ -13,6 +13,12 @@ try:
 except Player.TooManyPlayersException:
     ## 当已存在相同的QQ号时会导致此异常
     print('此QQ号已被绑定')
+except Player.TheSameQQException:
+    ## 当已存在相同的QQ号时会导致此异常
+    print('此QQ号已被绑定')
+except Player.TheSameIDException:
+    ## 当已存在相同的Xbox ID时会导致此异常
+    print('此ID号已被绑定')
 ```
 ### 获取信息
 ```Python
