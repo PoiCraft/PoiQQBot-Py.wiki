@@ -38,6 +38,7 @@ except Palyer.PlayerNotFoundException:
 player = Player(QQ号)
 str(player) ## 可获得 Xbox ID
 int(player) ## 可获得 QQ号
+player.remove() ## 从数据库中移除此玩家
 ```
 #### 获得玩家列表:
 ```Python
