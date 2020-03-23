@@ -53,7 +53,7 @@ player.addTpCount(5)
 # 当计数值大于最大值时，会导致 ToMuchTpException 异常
 
 try:
-    player.addToCount()
+    player.addTpCount()
 except Player.ToMuchTpException:
     print("TP 请求已达丄限")
 else:
