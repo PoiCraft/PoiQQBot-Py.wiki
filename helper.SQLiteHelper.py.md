@@ -41,7 +41,7 @@ player.addTpCount() ## 计数 +1
 player.TpCount() ## 获取计数值
 
 # player.addToCount() 有一个可选的参数，用于指定最大计数值。默认为三
-#一下是一个规定最大计数值为5的例子
+# 以下是一个规定最大计数值为5的例子
 player.addTpCount(5)
 # 若自定义了最大值，每次调用此方法都需提供自定义的最大值
 
