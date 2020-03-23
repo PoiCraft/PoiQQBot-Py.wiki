@@ -16,6 +16,8 @@ except Player.TheSameQQException:
 except Player.TheSameIDException:
     ## 当已存在相同的Xbox ID时会导致此异常
     print('此ID号已被绑定')
+else:
+    print('绑定成功')
 ```
 ### 获取信息
 ```Python
@@ -54,6 +56,8 @@ try:
     player.addToCount()
 except Player.ToMuchTpException:
     print("TP 请求已达丄限")
+else:
+    print('正常传送')
 ```
 
 ### 其它
