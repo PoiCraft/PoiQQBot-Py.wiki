@@ -33,6 +33,26 @@ except Palyer.PlayerNotFoundException:
 
 ```
 
+### TP 计数
+```Python
+player = Player(QQ号)
+player.cleanTpCount() ## 清空计数
+player.addTpCount() ## 计数 +1
+player.TpCount() ## 获取计数值
+
+# player.addToCount() 有一个可选的参数，用于指定最大计数值。默认为三
+#一下是一个规定最大计数值为5的例子
+player.addTpCount(5)
+# 若自定义了最大值，每次调用此方法都需提供自定义的最大值
+
+# 当计数值大于最大值时，会导致 ToMuchTpException 异常
+
+try:
+    player.addToCount()
+except Player.ToMuchTpException:
+    print("TP 请求已达丄限")
+
+
 ### 其它
 ```Python
 player = Player(QQ号)
