@@ -3,7 +3,7 @@
 ## Player
 
 ```Python
-from SQLiteHelper import Player
+from helper.SQLiteHelper import Player
 ```
 
 ### 添加绑定
