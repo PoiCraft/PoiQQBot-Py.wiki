@@ -10,9 +10,6 @@ from helper.SQLiteHelper import Player
 ```Python
 try:
     Player(QQ号,XboxID)
-except Player.TooManyPlayersException:
-    ## 当已存在相同的QQ号时会导致此异常
-    print('此QQ号已被绑定')
 except Player.TheSameQQException:
     ## 当已存在相同的QQ号时会导致此异常
     print('此QQ号已被绑定')
