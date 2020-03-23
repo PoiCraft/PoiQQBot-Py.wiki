@@ -51,7 +51,7 @@ try:
     player.addToCount()
 except Player.ToMuchTpException:
     print("TP 请求已达丄限")
-
+```
 
 ### 其它
 ```Python
