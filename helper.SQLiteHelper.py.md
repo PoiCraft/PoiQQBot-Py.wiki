@@ -10,10 +10,10 @@ from helper.SQLiteHelper import Player
 ```Python
 try:
     Player(QQ号,XboxID)
-except Player.TheSameQQException:
+except Player.UsedQQException:
     ## 当已存在相同的QQ号时会导致此异常
     print('此QQ号已被绑定')
-except Player.TheSameIDException:
+except Player.UsedIDException:
     ## 当已存在相同的Xbox ID时会导致此异常
     print('此ID号已被绑定')
 else:
@@ -50,11 +50,11 @@ player.TpCount() ## 获取计数值
 player.addTpCount(5)
 # 若自定义了最大值，每次调用此方法都需提供自定义的最大值
 
-# 当计数值大于最大值时，会导致 ToMuchTpException 异常
+# 当计数值大于最大值时，会导致 TooMuchTpException 异常
 
 try:
     player.addTpCount()
-except Player.ToMuchTpException:
+except Player.TooMuchTpException:
     print("TP 请求已达丄限")
 else:
     print('正常传送')
