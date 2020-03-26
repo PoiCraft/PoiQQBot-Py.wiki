@@ -70,9 +70,58 @@ player.remove() ## 从数据库中移除此玩家
 #### 获得玩家列表:
 ```Python
 Player.list()
-## 此方法为静态方法
+## 此方法为静态方法，返回一个 Player 组成的 list
 ```
-返回值:
+
+## Team
 ```Python
-[{'qq':'xxx','id':'xxx'},{'qq':'xxx','id':'xxx'},...]
+form helper.DatabaseHelper import Team
 ```
+
+### 创建队伍
+```Python
+owner = Player('2331490629')
+try:
+    Team('队伍名',owner)
+except Team.UsedTeamNameException:
+    print('此队名已被使用')
+```
+
+### 查询信息
+```Python
+try:
+    t = Team('队伍名')
+
+    t.getOwner() # 查询队伍所有者
+    t.getMember() # 查询队伍成员
+    t.getOwnerAndMember() # 查询队伍所有者和成员
+except Team.TeamNotFoundException:
+    print('找不到此队伍')
+```
+
+### 队伍管理
+```
+try:
+    t = Team('队伍名')
+    p = Player('123456')
+    try:
+        t.addMember(p) # 添加成员
+    except Team.AddedMemberException:
+        print('玩家已存在与此队伍')
+
+    try:
+        t.removeMember(p) # 移除成员
+    except Team.MemberNotFoundException:
+        print('找不到此成员')
+
+    t.remove() # 删除队伍
+
+except Team.TeamNotFoundException:
+    print('找不到此队伍')
+```
+
+### 其他
+```
+Team.list() # 获得所有队伍
+```
+    
