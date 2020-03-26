@@ -100,7 +100,7 @@ except Team.TeamNotFoundException:
 ```
 
 ### 队伍管理
-```
+```Python
 try:
     t = Team('队伍名')
     p = Player('123456')
@@ -121,7 +121,7 @@ except Team.TeamNotFoundException:
 ```
 
 ### 其他
-```
+```Python
 Team.list() # 获得所有队伍
 ```
     
